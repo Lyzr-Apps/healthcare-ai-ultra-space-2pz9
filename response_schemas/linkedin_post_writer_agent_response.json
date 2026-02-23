@@ -1,0 +1,24 @@
+{
+  "agent_name": "LinkedIn Post Writer Agent",
+  "agent_id": "699c540d3aff77bf1a4ebc33",
+  "description": "Generates a professional, engaging LinkedIn post about AI in healthcare transformation, the AISummit Delhi experience, and MyDigiRecords' leadership in digital health records, AI-powered insights, interoperability, patient empowerment, provider partnerships, and regulatory compliance. Writes in a first-person executive voice.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_content": "string",
+    "hashtags": [
+      "string"
+    ],
+    "word_count": "number",
+    "tone_used": "string"
+  },
+  "example_response": {
+    "post_content": "The full LinkedIn post text with proper formatting",
+    "hashtags": [
+      "sample string"
+    ],
+    "word_count": 0,
+    "tone_used": "The tone style applied to the post"
+  }
+}

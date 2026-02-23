@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "linkedin_post_writer": {
+      "agent_id": "699c540d3aff77bf1a4ebc33",
+      "name": "LinkedIn Post Writer Agent",
+      "type": "single",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

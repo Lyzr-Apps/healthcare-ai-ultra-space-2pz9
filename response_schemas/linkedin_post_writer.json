@@ -1,0 +1,13 @@
+{
+  "agent_name": "LinkedIn Post Writer Agent",
+  "agent_key": "linkedin_post_writer",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "post_content": "string - The full LinkedIn post text with proper formatting",
+    "hashtags": "array of strings - List of hashtags",
+    "word_count": "number - Approximate word count",
+    "tone_used": "string - The tone style applied"
+  }
+}
